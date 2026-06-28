@@ -1,0 +1,954 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ns0:Package xmlns:ns0="http://www.wfmc.org/2009/XPDL2.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Id="ff1ba430-c1a1-4bef-b068-1e8389d2924e" Name="Diagram 2">
+  <ns0:PackageHeader>
+    <ns0:XPDLVersion>2.2</ns0:XPDLVersion>
+    <ns0:Vendor>Bizagi Process Modeler.</ns0:Vendor>
+    <ns0:Created>2025-11-25T08:38:47.3921817+05:00</ns0:Created>
+    <ns0:ModificationDate>2025-11-27T20:40:02.2740403+05:00</ns0:ModificationDate>
+    <ns0:Description>Diagram 2</ns0:Description>
+    <ns0:Documentation />
+  </ns0:PackageHeader>
+  <ns0:RedefinableHeader>
+    <ns0:Author>Areej</ns0:Author>
+    <ns0:Version>1.0</ns0:Version>
+    <ns0:Countrykey>CO</ns0:Countrykey>
+  </ns0:RedefinableHeader>
+  <ns0:ExternalPackages />
+  <ns0:Pools>
+    <ns0:Pool Id="d01f34df-8c44-4b1b-ba59-3ee1ec469f2b" Name="Company" Process="e1556354-7725-4eb7-90f6-9fc6a29c1373" BoundaryVisible="true">
+      <ns0:Lanes />
+      <ns0:NodeGraphicsInfos>
+        <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="380" Width="2384" BorderColor="-16777216" FillColor="-1">
+          <ns0:Coordinates XCoordinate="196" YCoordinate="120" />
+          <ns0:TextDirection xsi:nil="true" />
+        </ns0:NodeGraphicsInfo>
+      </ns0:NodeGraphicsInfos>
+    </ns0:Pool>
+    <ns0:Pool Id="62feee79-4f0a-46a7-bd97-9685ce8eb4ae" Name="ClientSend Staffing Request" Process="54d390bd-5cac-4510-aadf-c30c423ec214" BoundaryVisible="true">
+      <ns0:Lanes />
+      <ns0:NodeGraphicsInfos>
+        <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="290" Width="2384" BorderColor="-16777216" FillColor="-1">
+          <ns0:Coordinates XCoordinate="196" YCoordinate="650" />
+          <ns0:TextDirection xsi:nil="true" />
+        </ns0:NodeGraphicsInfo>
+      </ns0:NodeGraphicsInfos>
+    </ns0:Pool>
+    <ns0:Pool Id="747d39bd-fd5a-49a8-a824-f9c997337413" Process="8e25418b-fb6d-44e2-8e35-dccefe1d9e8f" BoundaryVisible="false">
+      <ns0:Lanes />
+      <ns0:NodeGraphicsInfos>
+        <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="350" Width="700" BorderColor="-16777216" FillColor="-1">
+          <ns0:Coordinates XCoordinate="30" YCoordinate="30" />
+          <ns0:TextDirection xsi:nil="true" />
+        </ns0:NodeGraphicsInfo>
+      </ns0:NodeGraphicsInfos>
+    </ns0:Pool>
+  </ns0:Pools>
+  <ns0:MessageFlows>
+    <ns0:MessageFlow Id="02b9040d-8c48-4e73-8d61-0aac0f99d2d1" Name="Staffing Request" Source="251db5ad-1021-490e-911a-4dc7132d222e" Target="cad617d3-f330-46bd-b3ef-71d5934454f1">
+      <ns0:ConnectorGraphicsInfos>
+        <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+          <ns0:TextDirection xsi:nil="true" />
+          <ns0:Coordinates XCoordinate="380" YCoordinate="750" />
+          <ns0:Coordinates XCoordinate="380" YCoordinate="320" />
+        </ns0:ConnectorGraphicsInfo>
+      </ns0:ConnectorGraphicsInfos>
+      <ns0:ExtendedAttributes />
+    </ns0:MessageFlow>
+    <ns0:MessageFlow Id="c25bc8bc-b50a-4d6b-9e8b-7e215e8de425" Name="Requirement Details" Source="af58be56-7233-46bd-a2a7-c3d6b22a729b" Target="33636302-27c5-4b22-957e-866c240e1648">
+      <ns0:ConnectorGraphicsInfos>
+        <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+          <ns0:TextDirection xsi:nil="true" />
+          <ns0:Coordinates XCoordinate="560" YCoordinate="760" />
+          <ns0:Coordinates XCoordinate="560" YCoordinate="320" />
+        </ns0:ConnectorGraphicsInfo>
+      </ns0:ConnectorGraphicsInfos>
+      <ns0:ExtendedAttributes />
+    </ns0:MessageFlow>
+    <ns0:MessageFlow Id="261fabed-1918-44ab-95ff-75f4ce027e6b" Name="Contract" Source="c0b498e3-8f09-4714-aa43-da0d07cc1142" Target="508f4a97-a346-4772-a17f-607ca3e97bca">
+      <ns0:ConnectorGraphicsInfos>
+        <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+          <ns0:TextDirection xsi:nil="true" />
+          <ns0:Coordinates XCoordinate="1060" YCoordinate="330" />
+          <ns0:Coordinates XCoordinate="1060" YCoordinate="750" />
+        </ns0:ConnectorGraphicsInfo>
+      </ns0:ConnectorGraphicsInfos>
+      <ns0:ExtendedAttributes />
+    </ns0:MessageFlow>
+    <ns0:MessageFlow Id="dd77c110-a2e6-44ca-b3e2-9a2a51ab2d6f" Name="Approval" Source="5fa70231-88b6-44d8-a95b-197f7f097bb0" Target="537dc4be-126f-4665-adec-bd84796ce97f">
+      <ns0:ConnectorGraphicsInfos>
+        <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+          <ns0:TextDirection xsi:nil="true" />
+          <ns0:Coordinates XCoordinate="1330" YCoordinate="750" />
+          <ns0:Coordinates XCoordinate="1330" YCoordinate="320" />
+        </ns0:ConnectorGraphicsInfo>
+      </ns0:ConnectorGraphicsInfos>
+      <ns0:ExtendedAttributes />
+    </ns0:MessageFlow>
+    <ns0:MessageFlow Id="df634d43-7ee4-416a-95eb-2a6d8e0a4f85" Name="Deliverables" Source="29b616e2-6eb3-4684-9c78-813670bd4dcb" Target="e0e2829a-92c0-4782-a910-fe557c07cc7f">
+      <ns0:ConnectorGraphicsInfos>
+        <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+          <ns0:TextDirection xsi:nil="true" />
+          <ns0:Coordinates XCoordinate="1650" YCoordinate="320" />
+          <ns0:Coordinates XCoordinate="1650" YCoordinate="760" />
+        </ns0:ConnectorGraphicsInfo>
+      </ns0:ConnectorGraphicsInfos>
+      <ns0:ExtendedAttributes />
+    </ns0:MessageFlow>
+    <ns0:MessageFlow Id="c8489ff3-9957-4ea8-ba2d-21e820cc8123" Source="d1b93bce-dd76-43d7-b5fa-ede5f3b84b13" Target="17858b6d-78ca-4cea-a074-670bcdd28f94">
+      <ns0:ConnectorGraphicsInfos>
+        <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+          <ns0:TextDirection xsi:nil="true" />
+          <ns0:Coordinates XCoordinate="1830" YCoordinate="760" />
+          <ns0:Coordinates XCoordinate="1830" YCoordinate="320" />
+        </ns0:ConnectorGraphicsInfo>
+      </ns0:ConnectorGraphicsInfos>
+      <ns0:ExtendedAttributes />
+    </ns0:MessageFlow>
+    <ns0:MessageFlow Id="8665ff8b-0430-4e48-9ac4-d5a40a5a9390" Name="Feedback" Source="bc8f6afd-3cb2-4a25-aacf-b7d667f2b937" Target="d396c2b4-be7e-48b7-b795-45549ceab980">
+      <ns0:ConnectorGraphicsInfos>
+        <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+          <ns0:TextDirection xsi:nil="true" />
+          <ns0:Coordinates XCoordinate="2110" YCoordinate="760" />
+          <ns0:Coordinates XCoordinate="2110" YCoordinate="320" />
+        </ns0:ConnectorGraphicsInfo>
+      </ns0:ConnectorGraphicsInfos>
+      <ns0:ExtendedAttributes />
+    </ns0:MessageFlow>
+  </ns0:MessageFlows>
+  <ns0:Associations>
+    <ns0:Association Id="1f9a1420-11a8-4b7f-a471-0debaa486ea8" Source="49d024be-0dfd-45ca-bc05-61a24a76a0ed" Target="4053a989-abff-41f2-b22c-ae7fcfb01461">
+      <ns0:ConnectorGraphicsInfos>
+        <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+          <ns0:TextDirection xsi:nil="true" />
+          <ns0:Coordinates XCoordinate="920" YCoordinate="250" />
+          <ns0:Coordinates XCoordinate="920" YCoordinate="195" />
+        </ns0:ConnectorGraphicsInfo>
+      </ns0:ConnectorGraphicsInfos>
+      <ns0:ExtendedAttributes />
+    </ns0:Association>
+    <ns0:Association Id="2599ea8a-bedf-48fc-a3a7-5035d29f6005" Source="29b616e2-6eb3-4684-9c78-813670bd4dcb" Target="43d562f7-b4fe-4b35-a366-79ba0d66e922">
+      <ns0:ConnectorGraphicsInfos>
+        <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+          <ns0:TextDirection xsi:nil="true" />
+          <ns0:Coordinates XCoordinate="1664" YCoordinate="240" />
+          <ns0:Coordinates XCoordinate="1664" YCoordinate="195" />
+        </ns0:ConnectorGraphicsInfo>
+      </ns0:ConnectorGraphicsInfos>
+      <ns0:ExtendedAttributes />
+    </ns0:Association>
+    <ns0:Association Id="e7b56a59-9fe8-4ea3-8219-5f3b78db4ae1" Source="cad5f5d6-5c3b-431d-9117-fe396b8832fb" Target="ee24b984-a0d4-4ee7-94e0-34efd80a187b">
+      <ns0:ConnectorGraphicsInfos>
+        <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+          <ns0:TextDirection xsi:nil="true" />
+          <ns0:Coordinates XCoordinate="2250" YCoordinate="240" />
+          <ns0:Coordinates XCoordinate="2250" YCoordinate="180" />
+        </ns0:ConnectorGraphicsInfo>
+      </ns0:ConnectorGraphicsInfos>
+      <ns0:ExtendedAttributes />
+    </ns0:Association>
+  </ns0:Associations>
+  <ns0:WorkflowProcesses>
+    <ns0:WorkflowProcess Id="e1556354-7725-4eb7-90f6-9fc6a29c1373" Name="Company">
+      <ns0:ProcessHeader>
+        <ns0:Created>2025-11-27T20:40:25.7160448+05:00</ns0:Created>
+        <ns0:Description />
+      </ns0:ProcessHeader>
+      <ns0:RedefinableHeader>
+        <ns0:Author />
+        <ns0:Version />
+        <ns0:Countrykey>CO</ns0:Countrykey>
+      </ns0:RedefinableHeader>
+      <ns0:ActivitySets />
+      <ns0:DataInputOutputs>
+        <ns0:DataOutput Id="ad2cd252-3e9b-4439-89a2-86d83e960d38" IsCollection="false">
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="50" Width="40" BorderColor="-10066330" FillColor="-986896">
+              <ns0:Coordinates XCoordinate="0" YCoordinate="0" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:Documentation />
+        </ns0:DataOutput>
+        <ns0:DataOutput Id="c34ff2fa-641d-460c-9de4-dae4f7a86f42" IsCollection="false">
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="50" Width="40" BorderColor="-10066330" FillColor="-986896">
+              <ns0:Coordinates XCoordinate="0" YCoordinate="0" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:Documentation />
+        </ns0:DataOutput>
+        <ns0:DataOutput Id="c3916f0a-5486-4730-8996-46b1ede31907" IsCollection="false">
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="50" Width="40" BorderColor="-10066330" FillColor="-986896">
+              <ns0:Coordinates XCoordinate="0" YCoordinate="0" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:Documentation />
+        </ns0:DataOutput>
+      </ns0:DataInputOutputs>
+      <ns0:Activities>
+        <ns0:Activity Id="cad617d3-f330-46bd-b3ef-71d5934454f1" Name="Receive Staffing Request">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="330" YCoordinate="240" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="8" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="3387579e-ae50-4f44-aff2-5c2a784f10c0" Name="">
+          <ns0:Description />
+          <ns0:Event>
+            <ns0:IntermediateEvent Trigger="Timer">
+              <ns0:TriggerTimer />
+            </ns0:IntermediateEvent>
+          </ns0:Event>
+          <ns0:Documentation />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="36" Width="36" BorderColor="-6909623" FillColor="-66833">
+              <ns0:Coordinates XCoordinate="682" YCoordinate="362" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes>
+            <ns0:ExtendedAttribute Name="RuntimeProperties" Value="{&quot;cost&quot;:0}" />
+          <ns0:ExtendedAttribute Name="Duration" Value="11" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="33636302-27c5-4b22-957e-866c240e1648" Name="Receive Requirements">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="520" YCoordinate="240" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="13" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="e33b3880-8178-4c73-bf72-950c680de5d5" Name="">
+          <ns0:Description />
+          <ns0:Route />
+          <ns0:Documentation />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="50" Width="50" BorderColor="-5855715" FillColor="-52">
+              <ns0:Coordinates XCoordinate="635" YCoordinate="265" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="7" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="c7e7c9ac-30b4-477f-a775-b246e024a62c" Name="Resource Allocation">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="720" YCoordinate="250" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="14" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="49d024be-0dfd-45ca-bc05-61a24a76a0ed" Name="Contract Agreement Preparation">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:InputSets>
+            <ns0:InputSet />
+          </ns0:InputSets>
+          <ns0:OutputSets>
+            <ns0:OutputSet>
+              <ns0:Output ArtifactId="ad2cd252-3e9b-4439-89a2-86d83e960d38" />
+            </ns0:OutputSet>
+          </ns0:OutputSets>
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="870" YCoordinate="250" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="8" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="c0b498e3-8f09-4714-aa43-da0d07cc1142" Name="Sending Contract">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="1010" YCoordinate="250" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="12" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="537dc4be-126f-4665-adec-bd84796ce97f" Name="Integration into Client Team">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="1280" YCoordinate="240" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="6" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="11660bb2-f63b-4558-b342-761f426757e0" Name="Staff Deliverable">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:InputSets>
+            <ns0:InputSet />
+          </ns0:InputSets>
+          <ns0:OutputSets />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="1450" YCoordinate="240" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="5" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="29b616e2-6eb3-4684-9c78-813670bd4dcb" Name="Sending Deliverables&#10;Update">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:InputSets>
+            <ns0:InputSet />
+          </ns0:InputSets>
+          <ns0:OutputSets>
+            <ns0:OutputSet>
+              <ns0:Output ArtifactId="c34ff2fa-641d-460c-9de4-dae4f7a86f42" />
+            </ns0:OutputSet>
+          </ns0:OutputSets>
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="1600" YCoordinate="240" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="7" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="17858b6d-78ca-4cea-a074-670bcdd28f94" Name="Testing , Maintenance and Bug fixing">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="1780" YCoordinate="240" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="12" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="b0e459b2-077e-4e2f-913b-1ce53769ee3d" Name="Continuous Monitoring">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="2350" YCoordinate="240" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="13" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="cad5f5d6-5c3b-431d-9117-fe396b8832fb" Name="Store Documentation">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:InputSets>
+            <ns0:InputSet />
+          </ns0:InputSets>
+          <ns0:OutputSets>
+            <ns0:OutputSet>
+              <ns0:Output ArtifactId="c3916f0a-5486-4730-8996-46b1ede31907" />
+            </ns0:OutputSet>
+          </ns0:OutputSets>
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="2200" YCoordinate="240" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="11" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="d396c2b4-be7e-48b7-b795-45549ceab980" Name="Receive client Feedback">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="2050" YCoordinate="240" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="8" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="32917df3-1340-48dc-bcb9-67bca3ee86b6" Name="Ask For Client Feedback">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="1920" YCoordinate="240" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="12" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="7c564e7b-8241-4ecc-8a87-5dada15b1be8" Name="">
+          <ns0:Description />
+          <ns0:Event>
+            <ns0:EndEvent Result="None" />
+          </ns0:Event>
+          <ns0:Documentation />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="30" Width="30" BorderColor="-6750208" FillColor="-1135958">
+              <ns0:Coordinates XCoordinate="2496" YCoordinate="265" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="5" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+      </ns0:Activities>
+      <ns0:DataObjects>
+        <ns0:DataObject Id="4053a989-abff-41f2-b22c-ae7fcfb01461" Name="">
+          <ns0:Object>
+            <ns0:Documentation />
+          </ns0:Object>
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="50" Width="40" BorderColor="-10066330" FillColor="-986896">
+              <ns0:Coordinates XCoordinate="900" YCoordinate="145" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:DataField />
+          <ns0:ExtendedAttributes />
+        </ns0:DataObject>
+        <ns0:DataObject Id="43d562f7-b4fe-4b35-a366-79ba0d66e922" Name="">
+          <ns0:Object>
+            <ns0:Documentation />
+          </ns0:Object>
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="50" Width="40" BorderColor="-10066330" FillColor="-986896">
+              <ns0:Coordinates XCoordinate="1644" YCoordinate="145" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:DataField />
+          <ns0:ExtendedAttributes />
+        </ns0:DataObject>
+        <ns0:DataObject Id="ee24b984-a0d4-4ee7-94e0-34efd80a187b" Name="">
+          <ns0:Object>
+            <ns0:Documentation />
+          </ns0:Object>
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="50" Width="40" BorderColor="-10066330" FillColor="-986896">
+              <ns0:Coordinates XCoordinate="2230" YCoordinate="130" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:DataField />
+          <ns0:ExtendedAttributes />
+        </ns0:DataObject>
+      </ns0:DataObjects>
+      <ns0:Transitions>
+        <ns0:Transition Id="a376506c-eb94-4cb6-b663-ab8de9bcf134" From="cad617d3-f330-46bd-b3ef-71d5934454f1" To="33636302-27c5-4b22-957e-866c240e1648">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="430" YCoordinate="280" />
+              <ns0:Coordinates XCoordinate="520" YCoordinate="280" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="a2ce62c9-0bca-4e60-adaf-94fb7f7f9ac6" From="e33b3880-8178-4c73-bf72-950c680de5d5" To="3387579e-ae50-4f44-aff2-5c2a784f10c0">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="660" YCoordinate="315" />
+              <ns0:Coordinates XCoordinate="660" YCoordinate="380" />
+              <ns0:Coordinates XCoordinate="682" YCoordinate="380" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="bc74b924-96b9-4222-9ad0-140497255eb5" From="3387579e-ae50-4f44-aff2-5c2a784f10c0" To="c7e7c9ac-30b4-477f-a775-b246e024a62c">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="700" YCoordinate="362" />
+              <ns0:Coordinates XCoordinate="700" YCoordinate="346" />
+              <ns0:Coordinates XCoordinate="770" YCoordinate="346" />
+              <ns0:Coordinates XCoordinate="770" YCoordinate="330" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="b220d2b9-7624-4e5a-80b5-6ded56d62856" From="33636302-27c5-4b22-957e-866c240e1648" To="e33b3880-8178-4c73-bf72-950c680de5d5">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="620" YCoordinate="280" />
+              <ns0:Coordinates XCoordinate="628" YCoordinate="280" />
+              <ns0:Coordinates XCoordinate="628" YCoordinate="290" />
+              <ns0:Coordinates XCoordinate="635" YCoordinate="290" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="4b83338b-6fe0-4c63-89f3-42b672d45f9e" From="e33b3880-8178-4c73-bf72-950c680de5d5" To="c7e7c9ac-30b4-477f-a775-b246e024a62c">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="685" YCoordinate="290" />
+              <ns0:Coordinates XCoordinate="703" YCoordinate="290" />
+              <ns0:Coordinates XCoordinate="703" YCoordinate="270" />
+              <ns0:Coordinates XCoordinate="720" YCoordinate="270" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="e31d6339-bbd7-4ca3-ba85-351b78a73348" From="c7e7c9ac-30b4-477f-a775-b246e024a62c" To="49d024be-0dfd-45ca-bc05-61a24a76a0ed">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="820" YCoordinate="290" />
+              <ns0:Coordinates XCoordinate="870" YCoordinate="290" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="02d59009-3b4c-4665-8f64-26c763637ce3" From="49d024be-0dfd-45ca-bc05-61a24a76a0ed" To="c0b498e3-8f09-4714-aa43-da0d07cc1142">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="970" YCoordinate="290" />
+              <ns0:Coordinates XCoordinate="1010" YCoordinate="290" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="657402ed-b557-48da-bb5c-fdf15c7fa94c" From="537dc4be-126f-4665-adec-bd84796ce97f" To="11660bb2-f63b-4558-b342-761f426757e0">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="1380" YCoordinate="280" />
+              <ns0:Coordinates XCoordinate="1450" YCoordinate="280" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="dbb1e2e5-8c5a-4232-996e-f70783a0a5ec" From="11660bb2-f63b-4558-b342-761f426757e0" To="29b616e2-6eb3-4684-9c78-813670bd4dcb">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="1550" YCoordinate="280" />
+              <ns0:Coordinates XCoordinate="1600" YCoordinate="280" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="12e44917-f8e3-494b-b834-d512977047e4" From="17858b6d-78ca-4cea-a074-670bcdd28f94" To="32917df3-1340-48dc-bcb9-67bca3ee86b6">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="1880" YCoordinate="280" />
+              <ns0:Coordinates XCoordinate="1920" YCoordinate="280" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="2153dcf1-c4df-4f2e-9b9a-a53dcef12e51" From="b0e459b2-077e-4e2f-913b-1ce53769ee3d" To="7c564e7b-8241-4ecc-8a87-5dada15b1be8">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="2450" YCoordinate="280" />
+              <ns0:Coordinates XCoordinate="2496" YCoordinate="280" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="734c0465-4b19-474d-9d80-133c8b0d787c" From="cad5f5d6-5c3b-431d-9117-fe396b8832fb" To="b0e459b2-077e-4e2f-913b-1ce53769ee3d">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="2300" YCoordinate="280" />
+              <ns0:Coordinates XCoordinate="2350" YCoordinate="280" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="900d14ad-d7ad-4626-b321-ba15ace93a17" From="d396c2b4-be7e-48b7-b795-45549ceab980" To="cad5f5d6-5c3b-431d-9117-fe396b8832fb">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="2150" YCoordinate="280" />
+              <ns0:Coordinates XCoordinate="2200" YCoordinate="280" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="25ead166-4e83-4e3e-950a-bd08d5835417" From="32917df3-1340-48dc-bcb9-67bca3ee86b6" To="d396c2b4-be7e-48b7-b795-45549ceab980">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="2020" YCoordinate="280" />
+              <ns0:Coordinates XCoordinate="2050" YCoordinate="280" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+      </ns0:Transitions>
+      <ns0:DataAssociations>
+        <ns0:DataAssociation Id="68c9e7c2-58b7-4197-b900-dcce6c8fc244" From="ad2cd252-3e9b-4439-89a2-86d83e960d38" To="4053a989-abff-41f2-b22c-ae7fcfb01461">
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:DataAssociation>
+        <ns0:DataAssociation Id="d4c4c096-1eeb-46c1-97d0-e3b9c8e2519d" From="c34ff2fa-641d-460c-9de4-dae4f7a86f42" To="43d562f7-b4fe-4b35-a366-79ba0d66e922">
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:DataAssociation>
+        <ns0:DataAssociation Id="f43e5cf2-fb7a-4774-b385-274d5377a063" From="c3916f0a-5486-4730-8996-46b1ede31907" To="ee24b984-a0d4-4ee7-94e0-34efd80a187b">
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:DataAssociation>
+      </ns0:DataAssociations>
+      <ns0:ExtendedAttributes>
+        <ns0:ExtendedAttribute Name="RuntimeProperties" Value="{&quot;processClassProperties&quot;:{&quot;displayName&quot;:&quot;Company&quot;,&quot;accessType&quot;:&quot;Process&quot;,&quot;order&quot;:1,&quot;useParentCaseNumber&quot;:true,&quot;enableAlarms&quot;:true,&quot;enableNotifications&quot;:true,&quot;creationDate&quot;:&quot;2025-11-25T08:38:47.4233034+05:00&quot;},&quot;processProperties&quot;:{&quot;version&quot;:{&quot;numberVersion&quot;:&quot;1.0&quot;,&quot;isActive&quot;:true},&quot;versionCreationDate&quot;:&quot;2025-11-25T08:38:47.4233034+05:00&quot;,&quot;supportsScopes&quot;:true,&quot;caseAccessType&quot;:&quot;Public&quot;,&quot;renderVersion&quot;:2,&quot;formsVersion&quot;:0}}" />
+      </ns0:ExtendedAttributes>
+    </ns0:WorkflowProcess>
+    <ns0:WorkflowProcess Id="54d390bd-5cac-4510-aadf-c30c423ec214" Name="ClientSend Staffing Request">
+      <ns0:ProcessHeader>
+        <ns0:Created>2025-11-27T20:40:25.7190352+05:00</ns0:Created>
+        <ns0:Description />
+      </ns0:ProcessHeader>
+      <ns0:RedefinableHeader>
+        <ns0:Author />
+        <ns0:Version />
+        <ns0:Countrykey>CO</ns0:Countrykey>
+      </ns0:RedefinableHeader>
+      <ns0:ActivitySets />
+      <ns0:DataInputOutputs />
+      <ns0:Activities>
+        <ns0:Activity Id="1c135419-6c35-482d-813e-441b54f33bf5" Name="">
+          <ns0:Description />
+          <ns0:Event>
+            <ns0:StartEvent Trigger="None" />
+          </ns0:Event>
+          <ns0:Documentation />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="36" Width="36" BorderColor="-10311914" FillColor="-1638505">
+              <ns0:Coordinates XCoordinate="262" YCoordinate="772" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes>
+            <ns0:ExtendedAttribute Name="RuntimeProperties" Value="{}" />
+          <ns0:ExtendedAttribute Name="Duration" Value="9" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="251db5ad-1021-490e-911a-4dc7132d222e" Name="Send Staffing Request">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="330" YCoordinate="750" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="12" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="af58be56-7233-46bd-a2a7-c3d6b22a729b" Name="Provide Requirement Details">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="510" YCoordinate="760" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="9" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="5fa70231-88b6-44d8-a95b-197f7f097bb0" Name="Approve Contract">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="1280" YCoordinate="750" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="9" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="453ade23-1868-4788-bed8-78457c5940f7" Name="Review Contract">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="1150" YCoordinate="750" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="7" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="508f4a97-a346-4772-a17f-607ca3e97bca" Name="Receiving Contract">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="1010" YCoordinate="750" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="8" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="e0e2829a-92c0-4782-a910-fe557c07cc7f" Name="Receive Deliverables">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="1600" YCoordinate="760" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="6" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="d1b93bce-dd76-43d7-b5fa-ede5f3b84b13" Name="Perform Tests / Validate">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="1780" YCoordinate="760" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="5" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+        <ns0:Activity Id="bc8f6afd-3cb2-4a25-aacf-b7d667f2b937" Name="Provide Feedback">
+          <ns0:Description />
+          <ns0:Implementation>
+            <ns0:Task />
+          </ns0:Implementation>
+          <ns0:Performers />
+          <ns0:Documentation />
+          <ns0:Loop LoopType="None" />
+          <ns0:NodeGraphicsInfos>
+            <ns0:NodeGraphicsInfo ToolId="BizAgi_Process_Modeler" Height="80" Width="100" BorderColor="-16553830" FillColor="-1249281">
+              <ns0:Coordinates XCoordinate="2060" YCoordinate="760" />
+              <ns0:TextDirection xsi:nil="true" />
+            </ns0:NodeGraphicsInfo>
+          </ns0:NodeGraphicsInfos>
+          <ns0:ExtendedAttributes><ns0:ExtendedAttribute Name="Duration" Value="11" /></ns0:ExtendedAttributes>
+        </ns0:Activity>
+      </ns0:Activities>
+      <ns0:Transitions>
+        <ns0:Transition Id="cbe165b4-6709-48a0-b0cb-9a13e3b60bd1" From="1c135419-6c35-482d-813e-441b54f33bf5" To="251db5ad-1021-490e-911a-4dc7132d222e">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="298" YCoordinate="790" />
+              <ns0:Coordinates XCoordinate="330" YCoordinate="790" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="c8988cc5-05e0-4c4e-b5ef-a83322db352e" From="453ade23-1868-4788-bed8-78457c5940f7" To="5fa70231-88b6-44d8-a95b-197f7f097bb0">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="1250" YCoordinate="790" />
+              <ns0:Coordinates XCoordinate="1280" YCoordinate="790" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="4081d3dc-ab66-44ab-a7e8-17e9c7d04c57" From="508f4a97-a346-4772-a17f-607ca3e97bca" To="453ade23-1868-4788-bed8-78457c5940f7">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="1110" YCoordinate="790" />
+              <ns0:Coordinates XCoordinate="1150" YCoordinate="790" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+        <ns0:Transition Id="d36ab080-7d31-44ac-bcba-8879eca8a65f" From="e0e2829a-92c0-4782-a910-fe557c07cc7f" To="d1b93bce-dd76-43d7-b5fa-ede5f3b84b13">
+          <ns0:Condition />
+          <ns0:Description />
+          <ns0:ConnectorGraphicsInfos>
+            <ns0:ConnectorGraphicsInfo ToolId="BizAgi_Process_Modeler" BorderColor="-16777216">
+              <ns0:TextDirection xsi:nil="true" />
+              <ns0:Coordinates XCoordinate="1700" YCoordinate="800" />
+              <ns0:Coordinates XCoordinate="1780" YCoordinate="800" />
+            </ns0:ConnectorGraphicsInfo>
+          </ns0:ConnectorGraphicsInfos>
+          <ns0:ExtendedAttributes />
+        </ns0:Transition>
+      </ns0:Transitions>
+      <ns0:ExtendedAttributes>
+        <ns0:ExtendedAttribute Name="RuntimeProperties" Value="{&quot;processClassProperties&quot;:{&quot;displayName&quot;:&quot;ClientSend Staffing Request&quot;,&quot;accessType&quot;:&quot;Process&quot;,&quot;order&quot;:1,&quot;useParentCaseNumber&quot;:true,&quot;enableAlarms&quot;:true,&quot;enableNotifications&quot;:true,&quot;creationDate&quot;:&quot;2025-11-25T08:38:47.4911022+05:00&quot;},&quot;processProperties&quot;:{&quot;version&quot;:{&quot;numberVersion&quot;:&quot;1.0&quot;,&quot;isActive&quot;:true},&quot;versionCreationDate&quot;:&quot;2025-11-25T08:38:47.4911022+05:00&quot;,&quot;supportsScopes&quot;:true,&quot;caseAccessType&quot;:&quot;Public&quot;,&quot;renderVersion&quot;:2,&quot;formsVersion&quot;:0}}" />
+      </ns0:ExtendedAttributes>
+    </ns0:WorkflowProcess>
+    <ns0:WorkflowProcess Id="8e25418b-fb6d-44e2-8e35-dccefe1d9e8f">
+      <ns0:ProcessHeader>
+        <ns0:Created>2025-11-27T20:40:25.7190352+05:00</ns0:Created>
+        <ns0:Description />
+      </ns0:ProcessHeader>
+      <ns0:RedefinableHeader>
+        <ns0:Author />
+        <ns0:Version />
+        <ns0:Countrykey>CO</ns0:Countrykey>
+      </ns0:RedefinableHeader>
+      <ns0:ActivitySets />
+      <ns0:DataInputOutputs />
+      <ns0:ExtendedAttributes>
+        <ns0:ExtendedAttribute Name="RuntimeProperties" Value="{&quot;processClassProperties&quot;:{&quot;accessType&quot;:&quot;Process&quot;,&quot;order&quot;:1,&quot;useParentCaseNumber&quot;:true,&quot;enableAlarms&quot;:true,&quot;enableNotifications&quot;:true,&quot;creationDate&quot;:&quot;2025-11-25T08:38:47.6745347+05:00&quot;},&quot;processProperties&quot;:{&quot;version&quot;:{&quot;numberVersion&quot;:&quot;1.0&quot;,&quot;isActive&quot;:true},&quot;versionCreationDate&quot;:&quot;2025-11-25T08:38:47.6745347+05:00&quot;,&quot;supportsScopes&quot;:true,&quot;caseAccessType&quot;:&quot;Public&quot;,&quot;renderVersion&quot;:2,&quot;formsVersion&quot;:0}}" />
+      </ns0:ExtendedAttributes>
+    </ns0:WorkflowProcess>
+  </ns0:WorkflowProcesses>
+  <ns0:ExtendedAttributes />
+</ns0:Package>
